@@ -35,7 +35,7 @@ j=col+1;
 }
 
 // Recursive function to solve n-queens
-void solve(vector<string>& board, int row, int col,int n, vector<vector<string>>& ans){
+void solve(vector<string>& board, int row, int n, vector<vector<string>>& ans){
     // base case is that all N queens are placed on the board
     if(row==n){
         ans.push_back(board);
@@ -50,7 +50,7 @@ void solve(vector<string>& board, int row, int col,int n, vector<vector<string>>
             board[row][col]='Q';
 
             // go to next row
-            solve(board,row+1,col,n);
+            solve(board,row+1,n,ans);
 
             // do backtracking {remove the queen if all the n queens are not placed on the correct place they are supposed to be}
             board[row][col]='.';
