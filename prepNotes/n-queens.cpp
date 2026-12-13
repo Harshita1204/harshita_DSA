@@ -63,6 +63,7 @@ vector<vector<string>> solveNQueens(int n){
     vector<vector<string>>ans;
 
     //craete empty N*N chessboard
+
     vector<string >board(n,string(n,'.'));
 
     //start solving from the row 0
@@ -88,5 +89,7 @@ int main(){
             cout<<row;
          }
     }
+
+    
     return 0;
 }
