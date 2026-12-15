@@ -5,6 +5,7 @@ using namespace std;
 // function to check whether placing a queen is safe
 bool isSafe(vector<string>& board, int row, int col, int n){
     // check same columns
+
     for(int i=0;i<row;i++){
         if(board[i][col]=='Q'){
             return false;
@@ -16,6 +17,7 @@ bool isSafe(vector<string>& board, int row, int col, int n){
 
     while(i>=0&& j>=0){
         if(board[i][j]=='Q'){
+            
             return false;
         }
         i--;
